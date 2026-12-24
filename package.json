@@ -38,9 +38,8 @@
     "test": "yarn test:other && yarn test:code"
   },
   "resolutions": {
-    "ws": "8.21.0",
+    "ws": "8.23.4",
     "micromatch": "4.0.8",
-    "cross-spawn": "7.0.6",
     "eslint/**/minimatch": "3.1.5",
     "ts-node-dev/**/minimatch": "3.1.5",
     "typescript-eslint/**/minimatch": "9.0.9",
